@@ -1,0 +1,38 @@
+{
+    "extractedFields": {
+        "policy_number": null,
+        "policyholder_name": null,
+        "effective_dates": null,
+        "incident_date": null,
+        "incident_time": null,
+        "incident_location": null,
+        "incident_description": null,
+        "claimant": null,
+        "third_parties": null,
+        "contact_details": null,
+        "asset_type": "Vehicle",
+        "asset_id": null,
+        "estimated_damage": null,
+        "claim_type": "auto",
+        "attachments": [
+            "ACORD-Automobile-Loss-Notice-12.05.16.pdf"
+        ],
+        "initial_estimate": null
+    },
+    "missingFields": [
+        "policy_number",
+        "policyholder_name",
+        "incident_date",
+        "incident_time",
+        "incident_location",
+        "incident_description",
+        "claimant",
+        "contact_details",
+        "asset_id",
+        "estimated_damage",
+        "initial_estimate"
+    ],
+    "inconsistentFields": [],
+    "recommendedRoute": "Manual Review",
+    "reasoning": "Mandatory field(s) are missing: policy_number, policyholder_name, incident_date, incident_time, incident_location, incident_description, claimant, contact_details, asset_id, estimated_damage, initial_estimate. Therefore the claim requires manual review."
+}
